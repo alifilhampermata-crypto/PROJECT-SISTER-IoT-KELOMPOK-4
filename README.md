@@ -1,4 +1,4 @@
-# Sistem Monitoring Kualitas Udara Multi-Node Berbasis IoT (UAS SISTER)
+# Sistem Pemantauan Kualitas Udara Multi-Ruang Berbasis MQTT pada Laboratorium Komputer
 
 Sistem pemantauan kualitas udara (CO2, Suhu, Kelembapan) secara *real-time* menggunakan **ESP32**, **MQTT over TLS (EMQX Cloud)**, **InfluxDB 2.x**, dan **Grafana**. Proyek ini mengimplementasikan agregasi data di *edge*, keamanan berlapis (autentikasi, TLS port `8883`, ACL per topik, dan anti-*replay* berbasis `seq` di NVS), serta pengujian skalabilitas hingga 1.000 node.
 
