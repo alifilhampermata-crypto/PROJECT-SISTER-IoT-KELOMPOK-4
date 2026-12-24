@@ -3,9 +3,9 @@ import time
 from influxdb_client import InfluxDBClient
 
 INFLUX_URL = "http://localhost:8086"
-INFLUX_TOKEN = "ucNkg29u3pptfu3wM3AqsZZn56SCZAnyOi_h8heQ169YjB2ZqPOTB3C8g_31oS_lgwx_GnIXKAa6P7ArQU-1sg=="
+INFLUX_TOKEN = ""
 INFLUX_ORG = "kampus_iot"
-BUCKET_SUMBER = "udara_1m"  # Atau ganti ke "uji_e2_benar" kalau data masih sedikit
+BUCKET_SUMBER = "udara_1m"  
 
 # Estimasi ukuran 1 tahun untuk 1.000 node (asumsi ~35 byte/point setelah kompresi TSM InfluxDB)
 BYTES_PER_POINT_TSM = 35

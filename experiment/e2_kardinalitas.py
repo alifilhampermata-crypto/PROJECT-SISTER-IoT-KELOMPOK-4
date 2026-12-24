@@ -4,7 +4,7 @@ from influxdb_client import InfluxDBClient, Point, WritePrecision
 from influxdb_client.client.write_api import SYNCHRONOUS
 
 INFLUX_URL = "http://localhost:8086"
-INFLUX_TOKEN = "ucNkg29u3pptfu3wM3AqsZZn56SCZAnyOi_h8heQ169YjB2ZqPOTB3C8g_31oS_lgwx_GnIXKAa6P7ArQU-1sg=="
+INFLUX_TOKEN = ""
 INFLUX_ORG = "kampus_iot"
 
 JUMLAH_NODE = 1000
