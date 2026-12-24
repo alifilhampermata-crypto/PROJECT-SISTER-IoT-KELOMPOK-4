@@ -5,15 +5,15 @@ from influxdb_client import InfluxDBClient, Point
 from influxdb_client.client.write_api import SYNCHRONOUS
 
 # --- KONFIGURASI EMQX CLOUD ---
-MQTT_BROKER = "h7d81f11.ala.asia-southeast1.emqxsl.com"
+MQTT_BROKER = ""
 MQTT_PORT = 8883
 MQTT_USER = "dashboard_reader"
-MQTT_PASS = "123"  # Ganti dengan password dashboard_reader
+MQTT_PASS = ""  # Ganti dengan password dashboard_reader
 MQTT_TOPIC = "kampus/gedungFTI/+/+/udara"
 
 # --- KONFIGURASI INFLUXDB LOKAL ---
 INFLUX_URL = "http://localhost:8086"
-INFLUX_TOKEN = "YxCGd_gXhOcGe-DcoaWBhHnklkGFIBSzj9Mbobp3UAvkuJKt8TfMEMDcXwWUkG0KSX_2a8QNJB7OHQLKP7J1cQ=="  # Paste token InfluxDB kamu di sini
+INFLUX_TOKEN = ""  
 INFLUX_ORG = "kampus_iot"
 INFLUX_BUCKET = "udara_1m"
 
