@@ -6,13 +6,13 @@
 #include <DHT.h>
 
 // ================= KREDENSIAL WIFI & EMQX CLOUD =================
-const char* WIFI_SSID   = "UNAND5G";
-const char* WIFI_PASS   = "HardiknasDiAndalas";
+const char* WIFI_SSID   = "";
+const char* WIFI_PASS   = "";
 
-const char* MQTT_BROKER = "h7d81f11.ala.asia-southeast1.emqxsl.com";
+const char* MQTT_BROKER = "";
 const int   MQTT_PORT   = 8883;
 const char* MQTT_USER   = "node2";
-const char* MQTT_PASS   = "alif1";
+const char* MQTT_PASS   = "";
 const char* CLIENT_ID   = "esp32_node2_mq135";
 
 // ================= PIN HARDWARE =================
