@@ -1,0 +1,18 @@
+{
+  "mqtt": {
+    "broker": "h7d81f11.ala.asia-southeast1.emqxsl.com",
+    "port": 8883,
+    "client_id": "node3_virtual_python",
+    "username": "node3",
+    "password": "hani1"
+  },
+  "lokasi": {
+    "prefix": "kampus",
+    "gedung": "gedungFTI",
+    "lantai": "lt1",
+    "ruang": "labTKTI"
+  },
+  "interval_baca_detik": 10,
+  "sampel_per_menit": 6,
+  "mode_simulasi": "simulasi"
+}
